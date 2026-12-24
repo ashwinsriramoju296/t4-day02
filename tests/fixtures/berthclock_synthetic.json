@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "record_ref": "SYN-PC-1",
+  "vessel_type": "container",
+  "eta_delay_minutes": 45,
+  "berth_window_open": true,
+  "pilot_required": true,
+  "weather_hold": true,
+  "cargo_priority": "high",
+  "_note": "synthetic test fixture; not real client data"
+}
