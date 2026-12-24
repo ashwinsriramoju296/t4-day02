@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "record_ref": "SYN-WO-1",
+  "asset_type": "wellhead",
+  "job_type": "corrective",
+  "criticality": "high",
+  "days_overdue": 9,
+  "h2s_risk": true,
+  "parts_on_hand": false,
+  "_note": "synthetic test fixture; not real client data"
+}
