@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "record_ref": "SYN-ORD-1",
+  "fitting_stage": "first_fit",
+  "days_to_event": 6,
+  "fabric_in_stock": true,
+  "alteration_complexity": "high",
+  "_note": "synthetic test fixture; not real client data"
+}
